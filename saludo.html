@@ -13,7 +13,9 @@
 
     // Pedimos el nombre hasta que no esté vacío
     
-      nombre = prompt("Introduce tu nombre:");
+      do {
+      nombre = prompt("Introduce tu nombre:")?.trim();
+    } while (!nombre);
     
 
     // Mostramos el saludo en la página
